@@ -3,7 +3,8 @@
   "theme": "catppuccin-mocha",
   "defaultThinkingLevel": "medium",
   "packages": [
-    "npm:pi-effort"
+    "npm:pi-effort",
+    "git:github.com/allrisc/pi-toggle-extensions@v1.0.0"
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-effort\",\"scope\":\"user\"}": "0.1.1"
